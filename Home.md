@@ -2,7 +2,7 @@ Welcome to the fe-w6-free-style wiki!
 
 # To do list 
 
-\_반응형 프로필(?) 포트폴리오 만들어보기!!!!!!!
+~~반응형 프로필(?) 포트폴리오 만들어보기!!!!!!!~~
 
 1. 웹페이지 Basis
   - [] HTML, CSS틀 만들기 
