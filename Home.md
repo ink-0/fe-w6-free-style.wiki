@@ -2,7 +2,7 @@ Welcome to the fe-w6-free-style wiki!
 
 # To do list 
 
-반응형 포트폴리오 클론코딩!!!!!!!
+반응형 포트폴리오 만들어보기!!!!!!!
 
 1. 웹페이지 Basis
   - [] HTML, CSS틀 만들기 
