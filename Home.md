@@ -9,13 +9,13 @@ Welcome to the fe-w6-free-style wiki!
 
 <br>
 
-1.회원관리
+### 1.회원관리
   - [ ] 회원가입
   - [ ] 로그인
 
 ***
 
-2.인증
+### 2.인증
   - [ ] 이메일을 이용한 인증
   - [ ] 비밀번호를 통한 인증
   - [ ] 구글을 통한 인증
@@ -24,7 +24,7 @@ Welcome to the fe-w6-free-style wiki!
 
 ***
 
-3. 실시간 처리
+### 3. 실시간 처리
   - [ ] 실시간처리
   - [ ] 트윗하기
   - [ ] 첨부파일 넣기
@@ -36,7 +36,8 @@ Welcome to the fe-w6-free-style wiki!
 
 ***
 초기 계획
-~~1. 웹페이지 Basis
+
+1. 웹페이지 Basis
   - [] HTML, CSS틀 만들기 
  -> 라이브러리를 한번 사용해볼 예정~~~
 
