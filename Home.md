@@ -6,6 +6,7 @@ Welcome to the fe-w6-free-style wiki!
 
 1. 웹페이지 Basis
   - [] HTML, CSS틀 만들기 
+ -> 라이브러리를 한번 사용해볼 예정~~~
 
 2. 반응형 웹사이트 
   - [] 스크롤 하면 색상 반응
