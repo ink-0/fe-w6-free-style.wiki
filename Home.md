@@ -1,7 +1,3 @@
-Welcome to the fe-w6-free-style wiki!
-
-# To do list 
-
 ~~반응형 프로필(?) 포트폴리오 만들어보기!!!!!!!~~ <- CSS 에 시간 소요할 것 같아 취소!!
 
 # 트위터 클론코딩을 통한 회원가입 & 로그인 구현
